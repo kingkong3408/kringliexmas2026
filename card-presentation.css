@@ -1,0 +1,18 @@
+/* Clip the export's 15px side and 20px top/bottom margins to the card's rounded edge.
+   The original 1177 x 863 PNG is kept untouched. */
+.card-shape {
+  display: block;
+  position: relative;
+  overflow: hidden;
+  aspect-ratio: 1147 / 823;
+  border-radius: 4.8% / 6.7%;
+}
+.card-shape img {
+  display: block;
+  position: absolute;
+  left: -1.30776%;
+  top: -2.43013%;
+  width: 102.61552%;
+  max-width: none;
+  height: auto;
+}

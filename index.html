@@ -5,21 +5,119 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#12372e">
   <title>Kringlie Family Christmas 2026</title>
-  <meta name="description" content="Christmas 2026 with the Kringlies. A new family letter, photos, and memories are on their way.">
+  <meta name="description" content="Christmas 2026 with the Kringlies. Our family card, photos, and memories from the year. Family letter coming soon.">
   <link rel="icon" href="https://kringlie.com/assets/ek-mark.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="card-presentation.css">
+  <link rel="stylesheet" href="winter.css">
+  <script src="winter.js" defer></script>
+  <link rel="stylesheet" href="gallery.css">
+  <script src="gallery.js" defer></script>
   <style>
-    :root{color-scheme:dark}*{box-sizing:border-box}body{margin:0;background:#12372e;color:#faf4e3;font:18px/1.7 "Avenir Next","Segoe UI",sans-serif;min-height:100svh;display:flex;flex-direction:column;background-image:radial-gradient(ellipse at 10% 5%,#41634d66,transparent 60%)}a{color:inherit;text-decoration:none}a:focus-visible{outline:2px solid #e6ca88;outline-offset:7px}.wrap{width:min(1040px,calc(100% - 48px));margin:auto}header{padding:28px 0;border-bottom:1px solid #c0d0b82b;display:flex;align-items:center;justify-content:space-between;gap:20px;font-size:15px}header strong{font-weight:650}header>a:last-child{color:#c4d1bd;border-bottom:1px solid #829a81}main{flex:1;display:grid;align-content:center;padding:76px 0 90px}.eyebrow{font:12px/1.6 "SFMono-Regular",Consolas,monospace;letter-spacing:2px;color:#c7d3b9;margin:0 0 18px}.year{font:italic 110px/.95 Georgia,serif;color:#e6ca88;margin:0 0 30px}h1{font:400 clamp(42px,7vw,76px)/1.08 Georgia,serif;letter-spacing:-1.5px;margin:0 0 28px}main>p:not(.eyebrow):not(.year){max-width:570px;color:#c9d5c7;margin:0 0 35px}.links{display:flex;gap:24px;align-items:center;flex-wrap:wrap}.button{background:#f1e7c9;color:#163c30;padding:13px 22px;border-radius:6px;font-size:15px;font-weight:700}.secondary{font-size:15px;border-bottom:1px solid #829a81;padding-bottom:3px}footer{padding:24px 0;border-top:1px solid #c0d0b82b;display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;color:#a8bda6;font-size:12px}@media(max-width:560px){header{font-size:13px;align-items:flex-start}header strong{max-width:160px;line-height:1.4}.year{font-size:90px}main{padding:58px 0 65px}h1{font-size:47px}.links{gap:22px}footer{gap:8px}.wrap{width:calc(100% - 40px)}}
+    :root{color-scheme:dark}*{box-sizing:border-box}body{margin:0;background:#12372e;color:#faf4e3;font:18px/1.7 "Avenir Next","Segoe UI",sans-serif;min-height:100svh;display:flex;flex-direction:column;background-image:radial-gradient(ellipse at 10% 5%,#41634d66,transparent 60%)}a{color:inherit;text-decoration:none}a:focus-visible{outline:2px solid #e6ca88;outline-offset:7px}.wrap{width:min(1200px,calc(100% - 48px));margin:auto}header{padding:28px 0;border-bottom:1px solid #c0d0b82b;display:flex;align-items:center;justify-content:space-between;gap:20px;font-size:15px}header strong{font-weight:650}header a{color:#c4d1bd;border-bottom:1px solid #829a81}main{flex:1}.hero{display:grid;grid-template-columns:.85fr 1.15fr;gap:65px;align-items:center;padding:76px 0 90px}.eyebrow{font:12px/1.6 "SFMono-Regular",Consolas,monospace;letter-spacing:2px;color:#c7d3b9;margin:0 0 18px}.year{font:italic 110px/.95 Georgia,serif;color:#e6ca88;margin:0 0 30px}h1{font:400 clamp(42px,4.7vw,68px)/1.08 Georgia,serif;letter-spacing:-1.5px;margin:0 0 28px}.intro>p:not(.eyebrow):not(.year){max-width:570px;color:#c9d5c7;margin:0 0 35px}.links{display:flex;gap:24px;align-items:center;flex-wrap:wrap}.button{background:#f1e7c9;color:#163c30;padding:13px 22px;border-radius:6px;font-size:15px;font-weight:700}.secondary{font-size:15px;border-bottom:1px solid #829a81;padding-bottom:3px}footer{padding:24px 0;border-top:1px solid #c0d0b82b;display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;color:#a8bda6;font-size:12px}.card-preview{margin:0}.card-preview figcaption{margin-top:18px;display:flex;gap:16px;justify-content:space-between;flex-wrap:wrap;font-size:13px;color:#c9d5c7}.card-preview figcaption a{border-bottom:1px solid #829a81}@media(max-width:900px){.hero{grid-template-columns:1fr;gap:45px}.intro{max-width:650px}.card-preview{max-width:720px}}@media(max-width:560px){header{font-size:13px;align-items:flex-start}header strong{max-width:160px;line-height:1.4}.year{font-size:90px} .hero{padding:58px 0 65px}h1{font-size:47px}.links{gap:22px}footer{gap:8px}.wrap{width:calc(100% - 40px)}}
   </style>
 </head>
 <body>
-  <header class="wrap"><strong>Kringlie Family Christmas</strong><a href="https://kringlie.com/">kringlie.com</a></header>
+  <canvas class="winter-snow" id="winter-snow" aria-hidden="true"></canvas>
+  <header class="wrap"><strong>Kringlie Family Christmas</strong><div class="header-controls"><button class="snow-toggle" type="button" aria-pressed="true" hidden>❄ Snow: On</button><a href="https://kringlie.com/">kringlie.com</a></div></header>
   <main class="wrap">
-    <p class="eyebrow">THE NEXT CHAPTER</p>
+    <section class="hero" aria-label="Christmas 2026">
+    <div class="intro">
+    <p class="eyebrow">CHRISTMAS WITH THE KRINGLIES</p>
     <p class="year" aria-label="2026">2026</p>
-    <h1>A little Christmas cheer<br>is on its way.</h1>
-    <p>We’re gathering this year’s stories, photos, and memories. Come back soon for Christmas with the Kringlies.</p>
-    <div class="links"><a class="button" href="https://kringlie.com/christmas/">Explore our Christmas collection</a><a class="secondary" href="https://kringliexmas2025.kringlie.com/">Revisit Christmas 2025</a></div>
+    <h1>Happy holidays<br>from the Kringlies.</h1>
+    <p>Our 2026 Christmas card and family photos are here. A few favorite moments from the year, with our family letter still to come.</p>
+    <div class="links"><a class="button" href="#family-photos">Browse the family photos</a><a class="secondary" href="https://kringliexmas2025.kringlie.com/">Revisit Christmas 2025</a></div>
+    </div>
+    <figure class="card-preview"><a class="card-shape" href="card.html" target="_blank" rel="noopener"><img src="assets/kringlie-christmas-card-2026.png" width="1177" height="863" alt="The 2026 Kringlie family holiday card, with a family photo and colorful dotted border" decoding="async" fetchpriority="high"></a><figcaption><span>Our 2026 Christmas card</span><a href="card.html" target="_blank" rel="noopener">View full-size card</a></figcaption></figure>
+    </section>
+    <section class="family-gallery" id="family-photos" aria-labelledby="gallery-heading">
+      <div class="gallery-heading"><div><p class="eyebrow">OUR YEAR IN PHOTOS</p><h2 id="gallery-heading">Life with the Kringlies.</h2></div><p>Family, familiar faces, and a few adventures along the way.<br><span>Choose a photo for a closer look.</span></p></div>
+      <div class="photo-grid">
+      <figure class="photo-card">
+        <a class="photo-link" href="assets/gallery/family-tennis.jpg" data-gallery aria-label="Enlarge: Family tennis" aria-describedby="caption-family-tennis">
+          <img src="assets/gallery/family-tennis-thumb.jpg" width="800" height="600" alt="Hale, Kai, Susan &amp; Erik on the court." loading="lazy" decoding="async">
+          <span class="enlarge-hint" aria-hidden="true">View photo</span>
+        </a>
+        <figcaption id="caption-family-tennis"><h3>Family tennis</h3><p>Hale, Kai, Susan &amp; Erik on the court.</p></figcaption>
+      </figure>
+      <figure class="photo-card">
+        <a class="photo-link" href="assets/gallery/hale-and-kai.jpg" data-gallery aria-label="Enlarge: Hale &amp; Kai" aria-describedby="caption-hale-and-kai">
+          <img src="assets/gallery/hale-and-kai-thumb.jpg" width="533" height="800" alt="Hale &amp; Kai standing together." loading="lazy" decoding="async">
+          <span class="enlarge-hint" aria-hidden="true">View photo</span>
+        </a>
+        <figcaption id="caption-hale-and-kai"><h3>Hale &amp; Kai</h3><p>The boys.</p></figcaption>
+      </figure>
+      <figure class="photo-card">
+        <a class="photo-link" href="assets/gallery/usta-awards.jpg" data-gallery aria-label="Enlarge: A night to celebrate" aria-describedby="caption-usta-awards">
+          <img src="assets/gallery/usta-awards-thumb.jpg" width="600" height="800" alt="Erik &amp; Susan at the USTA Northern Awards. VCTA: Organization Member of the Year." loading="lazy" decoding="async">
+          <span class="enlarge-hint" aria-hidden="true">View photo</span>
+        </a>
+        <figcaption id="caption-usta-awards"><h3>A night to celebrate</h3><p>Erik &amp; Susan at the USTA Northern Awards. VCTA: Organization Member of the Year.</p></figcaption>
+      </figure>
+      <figure class="photo-card">
+        <a class="photo-link" href="assets/gallery/hale-and-emma.jpg" data-gallery aria-label="Enlarge: Hale &amp; Emma" aria-describedby="caption-hale-and-emma">
+          <img src="assets/gallery/hale-and-emma-thumb.jpg" width="600" height="800" alt="Hale and his girlfriend, Emma." loading="lazy" decoding="async">
+          <span class="enlarge-hint" aria-hidden="true">View photo</span>
+        </a>
+        <figcaption id="caption-hale-and-emma"><h3>Hale &amp; Emma</h3><p>Hale and his girlfriend, Emma.</p></figcaption>
+      </figure>
+      <figure class="photo-card">
+        <a class="photo-link" href="assets/gallery/kai-and-lucy.jpg" data-gallery aria-label="Enlarge: Senior year begins" aria-describedby="caption-kai-and-lucy">
+          <img src="assets/gallery/kai-and-lucy-thumb.jpg" width="601" height="800" alt="Kai &amp; Lucy on the first day of senior year at Concordia College." loading="lazy" decoding="async">
+          <span class="enlarge-hint" aria-hidden="true">View photo</span>
+        </a>
+        <figcaption id="caption-kai-and-lucy"><h3>Senior year begins</h3><p>Kai &amp; Lucy on the first day of senior year at Concordia College.</p></figcaption>
+      </figure>
+      <figure class="photo-card">
+        <a class="photo-link" href="assets/gallery/three-generations.jpg" data-gallery aria-label="Enlarge: Three generations" aria-describedby="caption-three-generations">
+          <img src="assets/gallery/three-generations-thumb.jpg" width="600" height="800" alt="Hale, Kai, Eliza &amp; Rachel with Grandma Kay and baby Beckham." loading="lazy" decoding="async">
+          <span class="enlarge-hint" aria-hidden="true">View photo</span>
+        </a>
+        <figcaption id="caption-three-generations"><h3>Three generations</h3><p>Hale, Kai, Eliza &amp; Rachel with Grandma Kay and baby Beckham.</p></figcaption>
+      </figure>
+      <figure class="photo-card">
+        <a class="photo-link" href="assets/gallery/grandma-carol-grandpa-al.jpg" data-gallery aria-label="Enlarge: Time with family" aria-describedby="caption-grandma-carol-grandpa-al">
+          <img src="assets/gallery/grandma-carol-grandpa-al-thumb.jpg" width="800" height="600" alt="Grandma Carol, Hale, Grandpa Al, Kai &amp; Susan." loading="lazy" decoding="async">
+          <span class="enlarge-hint" aria-hidden="true">View photo</span>
+        </a>
+        <figcaption id="caption-grandma-carol-grandpa-al"><h3>Time with family</h3><p>Grandma Carol, Hale, Grandpa Al, Kai &amp; Susan.</p></figcaption>
+      </figure>
+      <figure class="photo-card">
+        <a class="photo-link" href="assets/gallery/kai-fishing-canada.jpg" data-gallery aria-label="Enlarge: A summer catch" aria-describedby="caption-kai-fishing-canada">
+          <img src="assets/gallery/kai-fishing-canada-thumb.jpg" width="800" height="600" alt="Kai’s summer fishing trip to Canada." loading="lazy" decoding="async">
+          <span class="enlarge-hint" aria-hidden="true">View photo</span>
+        </a>
+        <figcaption id="caption-kai-fishing-canada"><h3>A summer catch</h3><p>Kai’s summer fishing trip to Canada.</p></figcaption>
+      </figure>
+      <figure class="photo-card">
+        <a class="photo-link" href="assets/gallery/hale-hunting.jpg" data-gallery aria-label="Enlarge: Out in the field" aria-describedby="caption-hale-hunting">
+          <img src="assets/gallery/hale-hunting-thumb.jpg" width="600" height="800" alt="Hale out hunting." loading="lazy" decoding="async">
+          <span class="enlarge-hint" aria-hidden="true">View photo</span>
+        </a>
+        <figcaption id="caption-hale-hunting"><h3>Out in the field</h3><p>Hale out hunting.</p></figcaption>
+      </figure>
+      <figure class="photo-card">
+        <a class="photo-link" href="assets/gallery/chief.jpg" data-gallery aria-label="Enlarge: Chief" aria-describedby="caption-chief">
+          <img src="assets/gallery/chief-thumb.jpg" width="800" height="560" alt="A little time in the sunshine." loading="lazy" decoding="async">
+          <span class="enlarge-hint" aria-hidden="true">View photo</span>
+        </a>
+        <figcaption id="caption-chief"><h3>Chief</h3><p>A little time in the sunshine.</p></figcaption>
+      </figure>
+      <figure class="photo-card">
+        <a class="photo-link" href="assets/gallery/frank.jpg" data-gallery aria-label="Enlarge: Frank" aria-describedby="caption-frank">
+          <img src="assets/gallery/frank-thumb.jpg" width="800" height="483" alt="Frank relaxing in his bed." loading="lazy" decoding="async">
+          <span class="enlarge-hint" aria-hidden="true">View photo</span>
+        </a>
+        <figcaption id="caption-frank"><h3>Frank</h3><p>Frank relaxing in his bed.</p></figcaption>
+      </figure>
+      </div>
+    </section>
   </main>
-  <footer class="wrap"><span>© 2026 The Kringlies</span><span>A family tradition, one year at a time.</span></footer>
+  <dialog class="photo-viewer" aria-label="Family photo viewer" aria-describedby="viewer-caption">
+    <div class="viewer-toolbar"><span id="viewer-count" aria-live="polite"></span><button type="button" class="viewer-close" aria-label="Close photo viewer" autofocus>Close <span aria-hidden="true">×</span></button></div>
+    <img class="viewer-image" alt="">
+    <div class="viewer-bottom"><button type="button" class="viewer-prev" aria-label="Previous photo">Previous</button><div class="viewer-caption" id="viewer-caption" aria-live="polite"></div><button type="button" class="viewer-next" aria-label="Next photo">Next</button></div>
+  </dialog>
+  <footer class="wrap"><span>© 2026 The Kringlies</span><a href="https://kringlie.com/christmas/">A family tradition, one year at a time.</a></footer>
 </body>
 </html>
