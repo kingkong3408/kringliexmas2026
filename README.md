@@ -2,7 +2,7 @@
 
 Website for https://kringliexmas2026.kringlie.com/.
 
-The draft includes the 2026 Christmas card, 15 captioned family photographs, and an adjustable snowfall effect. The poem/theme remains undecided and the family letter is still to come.
+The draft includes the 2026 Christmas card, 16 captioned family photographs, and an adjustable snowfall effect. The poem/theme remains undecided and the family letter is still to come.
 
 Gallery photos are resized copies from the separate `Christmas 2026 Photos` folder; the originals remain untouched. Each photo has an 800-pixel thumbnail and a 2000-pixel enlarged version. Photos retain their full frames. The gallery supports a keyboard-accessible viewer (Previous/Next, arrow keys, Escape) and direct image links when JavaScript is unavailable.
 
